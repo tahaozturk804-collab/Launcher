@@ -1,0 +1,10 @@
+C:\Users\oztur\source\repos\MonsterMC_Launcher\MonsterMC_Launcher\obj\Debug\net10.0-windows\LoginWindow.baml
+C:\Users\oztur\source\repos\MonsterMC_Launcher\MonsterMC_Launcher\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\oztur\source\repos\MonsterMC_Launcher\MonsterMC_Launcher\obj\Debug\net10.0-windows\LoginWindow.g.cs
+C:\Users\oztur\source\repos\MonsterMC_Launcher\MonsterMC_Launcher\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\oztur\source\repos\MonsterMC_Launcher\MonsterMC_Launcher\obj\Debug\net10.0-windows\MonsterMC_Launcher_MarkupCompile.cache
+C:\Users\oztur\source\repos\MonsterMC_Launcher\MonsterMC_Launcher\obj\Debug\net10.0-windows\MonsterMC_Launcher.g.resources
+C:\Users\oztur\source\repos\MonsterMC_Launcher\MonsterMC_Launcher\obj\Debug\net10.0-windows\MonsterMC_Launcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oztur\source\repos\MonsterMC_Launcher\MonsterMC_Launcher\obj\Debug\net10.0-windows\MonsterMC_Launcher.AssemblyInfoInputs.cache
+C:\Users\oztur\source\repos\MonsterMC_Launcher\MonsterMC_Launcher\obj\Debug\net10.0-windows\MonsterMC_Launcher.AssemblyInfo.cs
+C:\Users\oztur\source\repos\MonsterMC_Launcher\MonsterMC_Launcher\obj\Debug\net10.0-windows\MonsterMC_Launcher.csproj.CoreCompileInputs.cache
